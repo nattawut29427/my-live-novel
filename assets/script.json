@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "character": "System",
+    "text": "ยินดีต้อนรับสู่โลกของ My Live Novel!",
+    "image": "",
+    "background": "assets/Images/menu/main.jpeg"
+  },
+  {
+    "id": 2,
+    "character": "Persona",
+    "text": "สวัสดี! ฉันเป็นตัวมาสคอต คุณพร้อมจะเขียนเกมหรือยัง?",
+    "image": "assets/Images/menu/char-new.png",
+    "background": "assets/Images/menu/main.jpeg"
+  },
+  {
+    "id": 3,
+    "character": "Player",
+    "text": "แน่นอน! มาเริ่มสร้างกันเถอะ!",
+    "image": "",
+    "background": "assets/Images/menu/main.jpeg"
+  }
+]

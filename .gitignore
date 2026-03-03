@@ -1,0 +1,32 @@
+# --- Go Binaries ---
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# ไฟล์ Executable ที่ Build ออกมาเอง (ถ้ามีชื่อเฉพาะ)
+main
+game
+
+# --- Air (Hot Reload) ---
+/tmp/
+build-errors.log
+
+# --- Dependencies ---
+# ปกติไม่ต้องเก็บ vendor ถ้าใช้ go modules (go.mod/go.sum เก็บไว้)
+# vendor/
+
+# --- IDEs / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS Specific ---
+Thumbs.db
+.DS_Store
+
+# --- Assets (Option) ---
+# หากมีไฟล์รูปหรือเสียงขนาดใหญ่มาก (เกิน 100MB) ที่ไม่ได้ใช้จริง 
+# หรือเป็นไฟล์ต้นฉบับ (เช่น .psd, .ai) ควรแยกออก
+# assets/originals/
