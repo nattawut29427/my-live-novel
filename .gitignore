@@ -5,7 +5,7 @@
 *.so
 *.dylib
 # ไฟล์ Executable ที่ Build ออกมาเอง (ถ้ามีชื่อเฉพาะ)
-main
+# main
 game
 
 # --- Air (Hot Reload) ---
